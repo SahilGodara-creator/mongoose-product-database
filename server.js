@@ -46,6 +46,9 @@ app.delete("/products/:id", async (req, res) => {
 
 // Start Server
 const PORT = process.env.PORT || 3000;
+app.get("/", (req, res) => {
+    res.send("Server is running successfully 🚀");
+});
 app.listen(PORT, () => {
     console.log("Server running");
 });
